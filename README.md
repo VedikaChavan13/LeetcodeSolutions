@@ -19,4 +19,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2295-replace-elements-in-an-array](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/2295-replace-elements-in-an-array) |
+## Two Pointers
+|  |
+| ------- |
+| [3983-subsequence-after-one-replacement](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/3983-subsequence-after-one-replacement) |
+## String
+|  |
+| ------- |
+| [3983-subsequence-after-one-replacement](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/3983-subsequence-after-one-replacement) |
 <!---LeetCode Topics End-->
