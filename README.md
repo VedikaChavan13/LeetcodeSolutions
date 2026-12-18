@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1992-find-all-groups-of-farmland](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2295-replace-elements-in-an-array](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/2295-replace-elements-in-an-array) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Hash Table
@@ -19,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0560-subarray-sum-equals-k](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/0560-subarray-sum-equals-k) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Simulation
 |  |
 | ------- |
@@ -47,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Matrix
 |  |
@@ -93,4 +96,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0637-average-of-levels-in-binary-tree](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0993-cousins-in-binary-tree](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/0993-cousins-in-binary-tree) |
 | [1992-find-all-groups-of-farmland](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/1992-find-all-groups-of-farmland) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
