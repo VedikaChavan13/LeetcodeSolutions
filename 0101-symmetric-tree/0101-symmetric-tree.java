@@ -27,7 +27,7 @@ class Solution {
         leftSub.add(root.left);
         rightSub.add(root.right);
 
-        while(!leftSub.isEmpty() || !rightSub.isEmpty()){
+        while(!leftSub.isEmpty() && !rightSub.isEmpty()){
 
             TreeNode leftVal= leftSub.poll();
             TreeNode rightVal= rightSub.poll();
