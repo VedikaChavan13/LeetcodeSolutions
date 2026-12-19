@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0560-subarray-sum-equals-k](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/0560-subarray-sum-equals-k) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2295-replace-elements-in-an-array](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/2295-replace-elements-in-an-array) |
@@ -29,10 +30,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3983-subsequence-after-one-replacement](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/3983-subsequence-after-one-replacement) |
 ## String
 |  |
 | ------- |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3983-subsequence-after-one-replacement](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Math
 |  |
