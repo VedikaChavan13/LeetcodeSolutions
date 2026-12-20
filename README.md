@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [2104-sum-of-subarray-ranges](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/2104-sum-of-subarray-ranges) |
 | [2295-replace-elements-in-an-array](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/2295-replace-elements-in-an-array) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -132,4 +133,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
+## Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/2104-sum-of-subarray-ranges) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
