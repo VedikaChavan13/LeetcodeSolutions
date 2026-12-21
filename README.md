@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0029-divide-two-integers](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/0029-divide-two-integers) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Greedy
 |  |
@@ -158,4 +159,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/1791-find-center-of-star-graph) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0029-divide-two-integers](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/0029-divide-two-integers) |
 <!---LeetCode Topics End-->
