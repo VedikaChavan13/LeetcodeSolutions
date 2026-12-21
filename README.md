@@ -78,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0993-cousins-in-binary-tree](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/0993-cousins-in-binary-tree) |
 | [1302-deepest-leaves-sum](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/1302-deepest-leaves-sum) |
 | [1609-even-odd-tree](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/1609-even-odd-tree) |
+| [2415-reverse-odd-levels-of-binary-tree](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/2415-reverse-odd-levels-of-binary-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -96,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1302-deepest-leaves-sum](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/1302-deepest-leaves-sum) |
 | [1609-even-odd-tree](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/1609-even-odd-tree) |
 | [1992-find-all-groups-of-farmland](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/1992-find-all-groups-of-farmland) |
+| [2415-reverse-odd-levels-of-binary-tree](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/2415-reverse-odd-levels-of-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
@@ -113,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0993-cousins-in-binary-tree](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/0993-cousins-in-binary-tree) |
 | [1302-deepest-leaves-sum](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/1302-deepest-leaves-sum) |
 | [1609-even-odd-tree](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/1609-even-odd-tree) |
+| [2415-reverse-odd-levels-of-binary-tree](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/2415-reverse-odd-levels-of-binary-tree) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -127,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0993-cousins-in-binary-tree](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/0993-cousins-in-binary-tree) |
 | [1302-deepest-leaves-sum](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/1302-deepest-leaves-sum) |
 | [1992-find-all-groups-of-farmland](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/1992-find-all-groups-of-farmland) |
+| [2415-reverse-odd-levels-of-binary-tree](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/2415-reverse-odd-levels-of-binary-tree) |
 ## Li Chao Tree
 |  |
 | ------- |
