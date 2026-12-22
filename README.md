@@ -100,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0513-find-bottom-left-tree-value](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/0513-find-bottom-left-tree-value) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/0637-average-of-levels-in-binary-tree) |
+| [0841-keys-and-rooms](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/0841-keys-and-rooms) |
 | [0993-cousins-in-binary-tree](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/0993-cousins-in-binary-tree) |
 | [1302-deepest-leaves-sum](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/1302-deepest-leaves-sum) |
 | [1609-even-odd-tree](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/1609-even-odd-tree) |
@@ -134,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0513-find-bottom-left-tree-value](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/0513-find-bottom-left-tree-value) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/0637-average-of-levels-in-binary-tree) |
+| [0841-keys-and-rooms](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/0841-keys-and-rooms) |
 | [0993-cousins-in-binary-tree](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/0993-cousins-in-binary-tree) |
 | [1302-deepest-leaves-sum](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/1302-deepest-leaves-sum) |
 | [1992-find-all-groups-of-farmland](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/1992-find-all-groups-of-farmland) |
@@ -162,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Graph Theory
 |  |
 | ------- |
+| [0841-keys-and-rooms](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/0841-keys-and-rooms) |
 | [1791-find-center-of-star-graph](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/1791-find-center-of-star-graph) |
 ## Bit Manipulation
 |  |
