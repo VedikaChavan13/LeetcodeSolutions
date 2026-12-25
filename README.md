@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0560-subarray-sum-equals-k](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/0560-subarray-sum-equals-k) |
+| [0994-rotting-oranges](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/0994-rotting-oranges) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
@@ -70,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0994-rotting-oranges](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/0994-rotting-oranges) |
 | [1992-find-all-groups-of-farmland](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Tree
@@ -106,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0637-average-of-levels-in-binary-tree](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0841-keys-and-rooms](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/0841-keys-and-rooms) |
 | [0993-cousins-in-binary-tree](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/0993-cousins-in-binary-tree) |
+| [0994-rotting-oranges](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/0994-rotting-oranges) |
 | [1302-deepest-leaves-sum](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/1302-deepest-leaves-sum) |
 | [1609-even-odd-tree](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/1609-even-odd-tree) |
 | [1992-find-all-groups-of-farmland](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/1992-find-all-groups-of-farmland) |
