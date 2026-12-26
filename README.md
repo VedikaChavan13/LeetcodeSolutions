@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0029-divide-two-integers](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/0029-divide-two-integers) |
 | [0319-bulb-switcher](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/0319-bulb-switcher) |
+| [0672-bulb-switcher-ii](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/0672-bulb-switcher-ii) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Greedy
 |  |
@@ -106,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0513-find-bottom-left-tree-value](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/0513-find-bottom-left-tree-value) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/0637-average-of-levels-in-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/0672-bulb-switcher-ii) |
 | [0841-keys-and-rooms](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/0841-keys-and-rooms) |
 | [0993-cousins-in-binary-tree](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/0993-cousins-in-binary-tree) |
 | [0994-rotting-oranges](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/0994-rotting-oranges) |
@@ -142,6 +144,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0513-find-bottom-left-tree-value](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/0513-find-bottom-left-tree-value) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/0637-average-of-levels-in-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/0672-bulb-switcher-ii) |
 | [0841-keys-and-rooms](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/0841-keys-and-rooms) |
 | [0993-cousins-in-binary-tree](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/0993-cousins-in-binary-tree) |
 | [1302-deepest-leaves-sum](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/1302-deepest-leaves-sum) |
@@ -177,6 +180,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/0029-divide-two-integers) |
+| [0672-bulb-switcher-ii](https://github.com/VedikaChavan13/LeetcodeSolutions/tree/master/0672-bulb-switcher-ii) |
 ## Counting
 |  |
 | ------- |
